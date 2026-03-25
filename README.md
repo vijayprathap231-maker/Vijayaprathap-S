@@ -13,4 +13,4 @@ Improve coding skills
 Learn new technologies
 Build real-world projects
 📫 Contact
-GitHub: https://github.com/Vijayaprathap-S⁠�
+GitHub: https://github.com/
